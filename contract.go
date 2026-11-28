@@ -1,7 +1,8 @@
-// The Go content contract - a technology of xmip-core-contract, in Go.
-//
-// ADR-0042 decision 3: a contract may be authored in any declared language
-// over the C ABI. ADR-0012: the header is the boundary. Go cannot lay out a C
+// A content contract in Go - an example of a module of one's own, which
+// ADR-0042 decision 3 makes an external module behind the C ABI, compiled by
+// its author; loaded, it starts the Go runtime in the process that loads it,
+// which ADR-0018 keeps out of Xmip's own processes unless configuration
+// invites it. ADR-0012: the header is the boundary. Go cannot lay out a C
 // vtable of its own functions, so bridge.c holds the entrypoint, the table and
 // the lifecycle exactly as the C contract does, and calls into Go for the one
 // thing that is the contract's: judging the bytes. Built with
