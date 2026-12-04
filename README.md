@@ -3,7 +3,7 @@
 An example, and no part of Xmip: a content contract written in Go, built as
 a C shared library a node opens through the module boundary,
 `include/xmip_module.h` in
-[xmip-core-abi](https://github.com/IlleNilsson/xmip-core-abi) (ADR-0012).
+[xmip-core-abi](https://github.com/xmip-io/xmip-core-abi) (ADR-0012).
 
 **It embeds the Go runtime in the process that loads it.** cgo builds it with
 `-buildmode=c-shared`, and opening that library starts Go's scheduler and
